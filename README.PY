@@ -2,9 +2,9 @@
 
 Name: Anusha
 
-USN: Your USN
+USN:MT26CS262
 
-Section: Your Section
+Section:B
 
 ## Programs
 1. calculator.py
